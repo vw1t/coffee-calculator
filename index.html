@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Order Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>CoffeeTime Café - Order Calculator</h1>
+        </div>
+    </header>
+
+    <section id="calculator">
+        <div class="container">
+            <h2>Place Your Order</h2>
+            <div class="menu-item">
+                <span>Espresso (€2): </span>
+                <input type="number" id="espresso" value="0" min="0">
+            </div>
+            <div class="menu-item">
+                <span>Latte (€3): </span>
+                <input type="number" id="latte" value="0" min="0">
+            </div>
+            <div class="menu-item">
+                <span>Cappuccino (€3): </span>
+                <input type="number" id="cappuccino" value="0" min="0">
+            </div>
+            <button id="calculateBtn">Calculate Total</button>
+            <p id="total">Total: €0</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 CoffeeTime Café</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
